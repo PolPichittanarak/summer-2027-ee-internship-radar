@@ -21,7 +21,7 @@
     "source": "Heron Power",
     "type": "ashby",
     "status": "OK",
-    "rows": 61
+    "rows": 62
   },
   {
     "source": "Northwood Space",
@@ -51,13 +51,13 @@
     "source": "Hardware Jobs (TrakkerHQ)",
     "type": "community",
     "status": "OK",
-    "rows": 211
+    "rows": 202
   },
   {
     "source": "Simplify Summer 2027",
     "type": "community",
     "status": "OK",
-    "rows": 197
+    "rows": 194
   },
   {
     "source": "Anduril",
@@ -123,13 +123,13 @@
     "source": "Rocket Lab",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 556
+    "rows": 554
   },
   {
     "source": "SpaceX",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 2892
+    "rows": 2903
   },
   {
     "source": "Stoke Space",
