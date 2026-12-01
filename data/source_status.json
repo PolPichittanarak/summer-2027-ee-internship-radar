@@ -3,7 +3,7 @@
     "source": "Antares",
     "type": "ashby",
     "status": "OK",
-    "rows": 85
+    "rows": 84
   },
   {
     "source": "Apex Technology",
@@ -39,7 +39,7 @@
     "source": "Skydio",
     "type": "ashby",
     "status": "OK",
-    "rows": 186
+    "rows": 187
   },
   {
     "source": "Hardware Internships 2027",
@@ -57,13 +57,13 @@
     "source": "Simplify Summer 2027",
     "type": "community",
     "status": "OK",
-    "rows": 182
+    "rows": 186
   },
   {
     "source": "Anduril",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 2597
+    "rows": 2602
   },
   {
     "source": "Astranis",
@@ -75,7 +75,7 @@
     "source": "DLR Group",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 153
+    "rows": 154
   },
   {
     "source": "Freeform",
@@ -87,13 +87,13 @@
     "source": "General Matter",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 140
+    "rows": 141
   },
   {
     "source": "HP IQ",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 28
+    "rows": 27
   },
   {
     "source": "K2 Space",
@@ -105,13 +105,13 @@
     "source": "Muon Space",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 128
+    "rows": 123
   },
   {
     "source": "Pacific Fusion",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 43
+    "rows": 42
   },
   {
     "source": "Parallel Systems",
@@ -123,13 +123,13 @@
     "source": "Rocket Lab",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 553
+    "rows": 552
   },
   {
     "source": "SpaceX",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 2948
+    "rows": 3221
   },
   {
     "source": "Stoke Space",

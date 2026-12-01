@@ -25,7 +25,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-08-19",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -55,7 +55,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-09-09",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -84,7 +84,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-09-24",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -114,7 +114,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-10-01",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -144,7 +144,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-09-10",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -174,7 +174,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-09-23",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -204,7 +204,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-10-26",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -234,37 +234,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-09-17",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
-    "opening": "Listed",
-    "misses": 0
-  },
-  {
-    "id": "4fcd2fcacbfabf2a",
-    "company": "SpaceX",
-    "title": "Summer 2027 Silicon Engineering Internship/Co-op",
-    "location": "Flexible - Any SpaceX Site",
-    "url": "https://boards.greenhouse.io/spacex/jobs/8621763002",
-    "source": "Employer ATS",
-    "source_key": "greenhouse:spacex",
-    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars. SUMMER 2027 SILICON ENGINEERING INTERNSHIP/CO-OP SpaceX seeks extraordinary students to join us for silicon hardware engineering roles in Summer 2027. As a silicon ",
-    "score": 79,
-    "category": "FPGA / ASIC / Digital",
-    "tags": [
-      "FPGA / ASIC / Digital",
-      "Test / Product / Reliability",
-      "Analog / Mixed-signal",
-      "Embedded / Firmware"
-    ],
-    "eligibility": "See restriction columns",
-    "citizenship_requirement": "U.S. person OR export authorization",
-    "export_control": "ITAR/EAR controls mentioned",
-    "security_clearance": "Not stated",
-    "visa_sponsorship": "Not stated",
-    "eligibility_evidence": "experience Applicant for this intern position must be a (i) U.S. citizen or national, (ii) U.S. lawful permanent resident (e.g., green card holder), (iii) Refugee under 8 U.S.C. § 1157, o … osition must be a (i) U.S. citizen or national, (ii) U.S. lawful permanent resident (e.g., green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv)",
-    "company_type": "Other / discovered",
-    "posted_at": "2026-08-03",
-    "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -294,7 +264,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-06-11",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -324,7 +294,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-08-20",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -353,7 +323,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-09-10",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -382,7 +352,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-10-20",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -412,7 +382,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-10-13",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -442,7 +412,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-09-22",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -472,7 +442,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-10-13",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -501,7 +471,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-09-30",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -530,7 +500,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-11-10",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -558,7 +528,7 @@
     "company_type": "Other / discovered",
     "posted_at": "",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -588,7 +558,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-11-20",
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -618,7 +588,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-10-14",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -647,7 +617,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-09-22",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -677,7 +647,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-02-07",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -706,7 +676,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-02-07",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -736,7 +706,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-10-19",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -768,7 +738,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-30",
     "opening": "Listed",
-    "misses": 0
+    "misses": 1
   },
   {
     "id": "e1971b87ad4caa09",
@@ -796,7 +766,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-11-25",
     "first_seen": "2026-11-25",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -825,7 +795,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-11-12",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -854,7 +824,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-11-12",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -883,7 +853,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-09-11",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -913,7 +883,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-11-21",
     "first_seen": "2026-11-21",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -943,7 +913,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-10-26",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -973,7 +943,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-11-24",
     "first_seen": "2026-11-25",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1001,7 +971,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-10-01",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1031,7 +1001,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-02-07",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1061,7 +1031,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-08-14",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1091,7 +1061,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-10-26",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1121,7 +1091,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-10-15",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1149,7 +1119,7 @@
     "company_type": "Other / discovered",
     "posted_at": "",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1177,7 +1147,7 @@
     "company_type": "Other / discovered",
     "posted_at": "",
     "first_seen": "2026-11-25",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1205,7 +1175,7 @@
     "company_type": "Other / discovered",
     "posted_at": "",
     "first_seen": "2026-11-25",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1233,7 +1203,7 @@
     "company_type": "Other / discovered",
     "posted_at": "",
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1263,7 +1233,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-10-19",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1293,7 +1263,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-04-13",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1322,7 +1292,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-09-11",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1352,7 +1322,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-11-25",
     "first_seen": "2026-11-25",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1381,7 +1351,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-02-07",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1411,7 +1381,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-09-03",
     "first_seen": "2026-11-25",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1440,7 +1410,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-10-20",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1470,7 +1440,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-09-30",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1500,7 +1470,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-11-16",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1528,7 +1498,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-10-05",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1557,7 +1527,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-09-04",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1586,7 +1556,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-09-01",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1616,7 +1586,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-09-01",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1643,7 +1613,7 @@
     "company_type": "Other / discovered",
     "posted_at": "",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1672,7 +1642,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-09-30",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1699,7 +1669,7 @@
     "company_type": "Other / discovered",
     "posted_at": "",
     "first_seen": "2026-11-23",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1726,7 +1696,7 @@
     "company_type": "Other / discovered",
     "posted_at": "",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1753,7 +1723,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-09-09",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1780,7 +1750,7 @@
     "company_type": "Startup watch",
     "posted_at": "",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1809,7 +1779,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-08-19",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1839,7 +1809,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-09-03",
     "first_seen": "2026-11-25",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1868,7 +1838,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-10-02",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1897,7 +1867,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-09-11",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1926,7 +1896,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-09-22",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1955,7 +1925,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-09-11",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -1984,7 +1954,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-09-11",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2011,7 +1981,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-10-01",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2038,7 +2008,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-10-01",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2065,7 +2035,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-10-01",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2092,7 +2062,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-10-01",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2119,7 +2089,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-10-01",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2146,7 +2116,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-10-01",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2173,7 +2143,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-10-01",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2200,7 +2170,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-11-18",
     "first_seen": "2026-11-18",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2229,7 +2199,7 @@
     "company_type": "Startup watch",
     "posted_at": "2025-12-08",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2258,7 +2228,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-11-16",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2285,7 +2255,7 @@
     "company_type": "Other / discovered",
     "posted_at": "",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2312,7 +2282,7 @@
     "company_type": "Other / discovered",
     "posted_at": "",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2341,7 +2311,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-10-14",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2369,7 +2339,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-10-05",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2398,7 +2368,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-09-17",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2425,7 +2395,7 @@
     "company_type": "Other / discovered",
     "posted_at": "",
     "first_seen": "2026-11-18",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2452,7 +2422,7 @@
     "company_type": "Other / discovered",
     "posted_at": "",
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2479,7 +2449,7 @@
     "company_type": "Other / discovered",
     "posted_at": "",
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2506,7 +2476,7 @@
     "company_type": "Other / discovered",
     "posted_at": "",
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2533,7 +2503,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-11-10",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2560,7 +2530,7 @@
     "company_type": "Other / discovered",
     "posted_at": "",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2587,7 +2557,7 @@
     "company_type": "Other / discovered",
     "posted_at": "",
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2614,7 +2584,7 @@
     "company_type": "Other / discovered",
     "posted_at": "",
     "first_seen": "2026-11-24",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2641,7 +2611,7 @@
     "company_type": "Other / discovered",
     "posted_at": "",
     "first_seen": "2026-11-27",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2669,7 +2639,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-11-17",
     "first_seen": "2026-11-17",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2696,7 +2666,7 @@
     "company_type": "Other / discovered",
     "posted_at": "",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2723,7 +2693,34 @@
     "company_type": "Other / discovered",
     "posted_at": "",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
+    "opening": "Listed",
+    "misses": 0
+  },
+  {
+    "id": "4fcd2fcacbfabf2a",
+    "company": "SpaceX",
+    "title": "Summer 2027 Silicon Engineering Internship/Co-op",
+    "location": "Flexible - Any SpaceX Site",
+    "url": "https://boards.greenhouse.io/spacex/jobs/8621763002",
+    "source": "Employer ATS",
+    "source_key": "greenhouse:spacex",
+    "summary": "SpaceX was founded under the belief that a future where humanity is out exploring the stars is fundamentally more exciting than one where we are not. Today SpaceX is actively developing the technologies to make this possible, with the ultimate goal of&nbsp;enabling human life on Mars. SUMMER 2027 SILICON ENGINEERING INTERNSHIP/CO-OP SpaceX seeks extraordinary students to join us for silicon hardware engineering roles in Summer 2027. As a silicon ",
+    "score": 50,
+    "category": "FPGA / ASIC / Digital",
+    "tags": [
+      "FPGA / ASIC / Digital"
+    ],
+    "eligibility": "See restriction columns",
+    "citizenship_requirement": "U.S. person OR export authorization",
+    "export_control": "ITAR/EAR controls mentioned",
+    "security_clearance": "Not stated",
+    "visa_sponsorship": "Not stated",
+    "eligibility_evidence": "experience Applicant for this intern position must be a (i) U.S. citizen or national, (ii) U.S. lawful permanent resident (e.g., green card holder), (iii) Refugee under 8 U.S.C. § 1157, o … osition must be a (i) U.S. citizen or national, (ii) U.S. lawful permanent resident (e.g., green card holder), (iii) Refugee under 8 U.S.C. § 1157, or (iv)",
+    "company_type": "Other / discovered",
+    "posted_at": "2026-08-03",
+    "first_seen": "2026-11-16",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2750,7 +2747,7 @@
     "company_type": "Other / discovered",
     "posted_at": "",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2777,7 +2774,7 @@
     "company_type": "Other / discovered",
     "posted_at": "",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2804,7 +2801,7 @@
     "company_type": "Other / discovered",
     "posted_at": "",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2832,7 +2829,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-11-05",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2860,7 +2857,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-09-30",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2887,7 +2884,7 @@
     "company_type": "Other / discovered",
     "posted_at": "",
     "first_seen": "2026-11-19",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2915,7 +2912,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-10-02",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2943,7 +2940,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-11-10",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2971,7 +2968,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-08-18",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -2999,7 +2996,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-08-31",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3027,7 +3024,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-10-22",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3055,7 +3052,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-10-26",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3083,7 +3080,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-11-10",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3111,7 +3108,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-09-02",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3139,7 +3136,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-09-01",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3167,7 +3164,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-11-19",
     "first_seen": "2026-11-19",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3195,7 +3192,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-10-19",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3223,7 +3220,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-06-11",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3251,7 +3248,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-10-21",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3279,7 +3276,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-08-19",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3307,7 +3304,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-09-29",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3335,7 +3332,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-08-31",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3363,7 +3360,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-09-30",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3390,7 +3387,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-09-29",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3418,7 +3415,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-09-29",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3446,7 +3443,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-11-16",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3474,7 +3471,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-09-17",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3502,7 +3499,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-09-09",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3530,7 +3527,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-10-19",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3558,7 +3555,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-09-17",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3586,7 +3583,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-09-09",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3613,7 +3610,7 @@
     "company_type": "Other / discovered",
     "posted_at": "",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3640,7 +3637,7 @@
     "company_type": "Other / discovered",
     "posted_at": "",
     "first_seen": "2026-11-26",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3667,7 +3664,7 @@
     "company_type": "Other / discovered",
     "posted_at": "",
     "first_seen": "2026-11-18",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3694,7 +3691,7 @@
     "company_type": "Other / discovered",
     "posted_at": "",
     "first_seen": "2026-11-24",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3721,7 +3718,7 @@
     "company_type": "Other / discovered",
     "posted_at": "",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3748,7 +3745,7 @@
     "company_type": "Other / discovered",
     "posted_at": "",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3775,7 +3772,7 @@
     "company_type": "Other / discovered",
     "posted_at": "",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3802,7 +3799,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-11-16",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3829,7 +3826,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-11-02",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3856,7 +3853,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-09-16",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3883,7 +3880,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-09-16",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3910,7 +3907,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-11-09",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3937,7 +3934,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-10-20",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3964,7 +3961,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-11-12",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -3991,7 +3988,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-11-20",
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4018,7 +4015,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-10-28",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4045,7 +4042,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-10-13",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4072,7 +4069,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-10-19",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4099,7 +4096,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-11-24",
     "first_seen": "2026-11-24",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4128,7 +4125,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-30",
     "opening": "Listed",
-    "misses": 0
+    "misses": 1
   },
   {
     "id": "509dc03c36227702",
@@ -4153,7 +4150,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-08-24",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4180,7 +4177,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-08-19",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4207,7 +4204,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-08-26",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4234,7 +4231,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-09-01",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4261,7 +4258,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-08-26",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4288,7 +4285,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-10-05",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4315,7 +4312,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-08-20",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4342,7 +4339,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-11-11",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4369,7 +4366,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-10-22",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4396,7 +4393,34 @@
     "company_type": "Startup watch",
     "posted_at": "2026-11-24",
     "first_seen": "2026-11-24",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
+    "opening": "Listed",
+    "misses": 0
+  },
+  {
+    "id": "481265d4b309faab",
+    "company": "Pacific Fusion",
+    "title": "Summer 2027 Structures & Tooling Engineering Internship",
+    "location": "San Leandro, CA",
+    "url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4505980009",
+    "source": "Employer ATS",
+    "source_key": "greenhouse:pacificfusion",
+    "summary": "About Pacific Fusion Pacific Fusion was founded in 2023 with the mission to power the world with abundant, affordable, clean energy. We are rapidly designing and building a pulser-driven inertial fusion system to achieve net facility gain (more fusion energy output than stored energy input). In parallel, we are developing the key components required to build affordable fusion systems. Our plans are ambitious. We have raised over $900M so far from",
+    "score": 38,
+    "category": "PCB / Hardware",
+    "tags": [
+      "PCB / Hardware"
+    ],
+    "eligibility": "See restriction columns",
+    "citizenship_requirement": "U.S.-person / protected status required",
+    "export_control": "ITAR/EAR controls mentioned",
+    "security_clearance": "Not stated",
+    "visa_sponsorship": "Not stated",
+    "eligibility_evidence": "u need assistance or any accommodation, please let us know. U.S. EXPORT CONTROL COMPLIANCE This position may require access to information or technology that is subject to U.S. export control la … uire access to information or technology that is subject to U.S. export control laws, such as ITAR or EAR. Under these regulations, we are required ",
+    "company_type": "Startup watch",
+    "posted_at": "2026-11-16",
+    "first_seen": "2026-11-16",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4423,7 +4447,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-09-17",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4450,7 +4474,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-09-16",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4477,7 +4501,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-06-11",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4504,7 +4528,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-10-02",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4531,7 +4555,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-10-05",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4558,7 +4582,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-11-16",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4585,7 +4609,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-09-09",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4614,7 +4638,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-30",
     "opening": "Listed",
-    "misses": 0
+    "misses": 1
   },
   {
     "id": "afae23015bf6a625",
@@ -4639,7 +4663,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-09-17",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4666,7 +4690,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-09-17",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4693,7 +4717,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-09-03",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4720,7 +4744,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-10-13",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4745,7 +4769,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-10-21",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4770,7 +4794,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-10-21",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4795,7 +4819,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-11-18",
     "first_seen": "2026-11-18",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4820,7 +4844,32 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-11-16",
     "first_seen": "2026-11-17",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
+    "opening": "Listed",
+    "misses": 0
+  },
+  {
+    "id": "b5072d11eb8b37ad",
+    "company": "Anduril",
+    "title": "2027 Division Operations Intern",
+    "location": "Costa Mesa, California, United States",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5312278007",
+    "source": "Employer ATS",
+    "source_key": "greenhouse:andurilindustries",
+    "summary": "Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands",
+    "score": 30,
+    "category": "Broad EE",
+    "tags": [],
+    "eligibility": "See restriction columns",
+    "citizenship_requirement": "U.S.-person / protected status required",
+    "export_control": "Export controls mentioned",
+    "security_clearance": "Not stated",
+    "visa_sponsorship": "Not stated",
+    "eligibility_evidence": "academic studies for at least one quarter or semester. Must be a U.S. Person due to required access to U.S. export-controlled information or facilities; U.S. clearance eligibility may be requ",
+    "company_type": "Other / discovered",
+    "posted_at": "2026-11-30",
+    "first_seen": "2026-12-01",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4845,7 +4894,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-11-16",
     "first_seen": "2026-11-17",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4870,7 +4919,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-11-25",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4895,7 +4944,7 @@
     "company_type": "Startup watch",
     "posted_at": "2025-12-08",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4920,7 +4969,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-09-28",
     "first_seen": "2026-11-17",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4945,7 +4994,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-11-16",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4970,7 +5019,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-11-16",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -4995,32 +5044,7 @@
     "company_type": "Startup watch",
     "posted_at": "2026-11-25",
     "first_seen": "2026-11-25",
-    "last_seen": "2026-11-30",
-    "opening": "Listed",
-    "misses": 0
-  },
-  {
-    "id": "481265d4b309faab",
-    "company": "Pacific Fusion",
-    "title": "Summer 2027 Structural Analysis Engineer Internship",
-    "location": "San Leandro, CA",
-    "url": "https://job-boards.greenhouse.io/pacificfusion/jobs/4505980009",
-    "source": "Employer ATS",
-    "source_key": "greenhouse:pacificfusion",
-    "summary": "About Pacific Fusion Pacific Fusion was founded in 2023 with the mission to power the world with abundant, affordable, clean energy. We are rapidly designing and building a pulser-driven inertial fusion system to achieve net facility gain (more fusion energy output than stored energy input). In parallel, we are developing the key components required to build affordable fusion systems. Our plans are ambitious. We have raised over $900M so far from",
-    "score": 30,
-    "category": "Broad EE",
-    "tags": [],
-    "eligibility": "See restriction columns",
-    "citizenship_requirement": "U.S.-person / protected status required",
-    "export_control": "ITAR/EAR controls mentioned",
-    "security_clearance": "Not stated",
-    "visa_sponsorship": "Not stated",
-    "eligibility_evidence": "u need assistance or any accommodation, please let us know. U.S. EXPORT CONTROL COMPLIANCE This position may require access to information or technology that is subject to U.S. export control la … uire access to information or technology that is subject to U.S. export control laws, such as ITAR or EAR. Under these regulations, we are required ",
-    "company_type": "Startup watch",
-    "posted_at": "2026-11-16",
-    "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -5045,7 +5069,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-09-09",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -5070,7 +5094,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-09-09",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -5095,7 +5119,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-09-09",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -5120,7 +5144,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-10-02",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -5145,7 +5169,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-10-02",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -5170,7 +5194,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-09-11",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -5195,7 +5219,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-09-11",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -5220,7 +5244,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-09-13",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -5245,7 +5269,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-09-16",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -5270,7 +5294,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-09-11",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -5295,7 +5319,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-09-16",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -5320,7 +5344,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-09-16",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -5345,7 +5369,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-09-17",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -5370,7 +5394,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-09-17",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -5395,7 +5419,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-10-16",
     "first_seen": "2026-11-16",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -5420,7 +5444,7 @@
     "company_type": "Other / discovered",
     "posted_at": "2026-11-19",
     "first_seen": "2026-11-20",
-    "last_seen": "2026-11-30",
+    "last_seen": "2026-12-01",
     "opening": "Listed",
     "misses": 0
   },
@@ -5452,7 +5476,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-17",
     "opening": "Check opening",
-    "misses": 39
+    "misses": 40
   },
   {
     "id": "b354554846881e08",
@@ -5482,7 +5506,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-18",
     "opening": "Check opening",
-    "misses": 36
+    "misses": 37
   },
   {
     "id": "9f5cdb50fefe830d",
@@ -5512,7 +5536,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-17",
     "opening": "Check opening",
-    "misses": 40
+    "misses": 41
   },
   {
     "id": "25b31f64ed63bafb",
@@ -5542,7 +5566,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-18",
     "opening": "Check opening",
-    "misses": 37
+    "misses": 38
   },
   {
     "id": "41482c318f757ed5",
@@ -5572,7 +5596,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-23",
     "opening": "Check opening",
-    "misses": 20
+    "misses": 21
   },
   {
     "id": "ead55d4137cbf6d7",
@@ -5632,7 +5656,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-23",
     "opening": "Check opening",
-    "misses": 20
+    "misses": 21
   },
   {
     "id": "ab3a173902ac9982",
@@ -5660,7 +5684,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-28",
     "opening": "Check opening",
-    "misses": 5
+    "misses": 6
   },
   {
     "id": "2bf26c871d8d2098",
@@ -5688,7 +5712,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-28",
     "opening": "Check opening",
-    "misses": 8
+    "misses": 9
   },
   {
     "id": "c5b2c4818253dae1",
@@ -5716,7 +5740,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-20",
     "opening": "Check opening",
-    "misses": 32
+    "misses": 33
   },
   {
     "id": "f200d44d13b244b5",
@@ -5746,7 +5770,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-19",
     "opening": "Check opening",
-    "misses": 33
+    "misses": 34
   },
   {
     "id": "6d9b741766044b7a",
@@ -5776,7 +5800,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-20",
     "opening": "Check opening",
-    "misses": 30
+    "misses": 31
   },
   {
     "id": "5493609e507397a7",
@@ -5804,7 +5828,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-18",
     "opening": "Check opening",
-    "misses": 38
+    "misses": 39
   },
   {
     "id": "34de9be4aabe9182",
@@ -5917,7 +5941,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-17",
     "opening": "Check opening",
-    "misses": 41
+    "misses": 42
   },
   {
     "id": "8c3e6ad1864c5c3e",
@@ -5945,7 +5969,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-22",
     "opening": "Check opening",
-    "misses": 25
+    "misses": 26
   },
   {
     "id": "1af8612d28688df1",
@@ -6004,7 +6028,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-24",
     "opening": "Check opening",
-    "misses": 18
+    "misses": 19
   },
   {
     "id": "567a73cfe6e9bae3",
@@ -6032,7 +6056,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-20",
     "opening": "Check opening",
-    "misses": 29
+    "misses": 30
   },
   {
     "id": "4ce8193bde7d3775",
@@ -6062,7 +6086,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-17",
     "opening": "Check opening",
-    "misses": 40
+    "misses": 41
   },
   {
     "id": "96b1c86ee42fb95b",
@@ -6092,7 +6116,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-23",
     "opening": "Check opening",
-    "misses": 20
+    "misses": 21
   },
   {
     "id": "03ec6014a6da6a0f",
@@ -6119,7 +6143,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-20",
     "opening": "Check opening",
-    "misses": 32
+    "misses": 33
   },
   {
     "id": "c88591e6b43ecedb",
@@ -6149,7 +6173,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-17",
     "opening": "Check opening",
-    "misses": 39
+    "misses": 40
   },
   {
     "id": "356003dfc9b6245d",
@@ -6176,7 +6200,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-18",
     "opening": "Check opening",
-    "misses": 37
+    "misses": 38
   },
   {
     "id": "04bb412e17b53748",
@@ -6204,7 +6228,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-17",
     "opening": "Check opening",
-    "misses": 40
+    "misses": 41
   },
   {
     "id": "e138a36514718098",
@@ -6231,7 +6255,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-22",
     "opening": "Check opening",
-    "misses": 22
+    "misses": 23
   },
   {
     "id": "b6b938d2ca07c6b8",
@@ -6258,7 +6282,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-27",
     "opening": "Check opening",
-    "misses": 11
+    "misses": 12
   },
   {
     "id": "370e45160a755602",
@@ -6285,7 +6309,7 @@
     "first_seen": "2026-11-28",
     "last_seen": "2026-11-28",
     "opening": "Check opening",
-    "misses": 6
+    "misses": 7
   },
   {
     "id": "211ac725b292c6a0",
@@ -6312,7 +6336,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-28",
     "opening": "Check opening",
-    "misses": 6
+    "misses": 7
   },
   {
     "id": "4206365e54097fab",
@@ -6339,7 +6363,7 @@
     "first_seen": "2026-11-19",
     "last_seen": "2026-11-20",
     "opening": "Check opening",
-    "misses": 29
+    "misses": 30
   },
   {
     "id": "53b8b4ff028aca37",
@@ -6422,7 +6446,7 @@
     "first_seen": "2026-11-20",
     "last_seen": "2026-11-24",
     "opening": "Check opening",
-    "misses": 19
+    "misses": 20
   },
   {
     "id": "5ac946df952a4a0d",
@@ -6449,7 +6473,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-17",
     "opening": "Check opening",
-    "misses": 41
+    "misses": 42
   },
   {
     "id": "687d05e92c1de7f2",
@@ -6476,7 +6500,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-22",
     "opening": "Check opening",
-    "misses": 22
+    "misses": 23
   },
   {
     "id": "237c1a12c09965ac",
@@ -6503,7 +6527,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-22",
     "opening": "Check opening",
-    "misses": 22
+    "misses": 23
   },
   {
     "id": "0063a0266825a7c9",
@@ -6530,7 +6554,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-20",
     "opening": "Check opening",
-    "misses": 29
+    "misses": 30
   },
   {
     "id": "80424ff96460d947",
@@ -6557,7 +6581,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-17",
     "opening": "Check opening",
-    "misses": 41
+    "misses": 42
   },
   {
     "id": "ba4d42629ca76886",
@@ -6584,7 +6608,7 @@
     "first_seen": "2026-11-17",
     "last_seen": "2026-11-25",
     "opening": "Check opening",
-    "misses": 16
+    "misses": 17
   },
   {
     "id": "2495324cf621a408",
@@ -6611,7 +6635,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-17",
     "opening": "Check opening",
-    "misses": 41
+    "misses": 42
   },
   {
     "id": "04191c8605c2e194",
@@ -6638,7 +6662,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-28",
     "opening": "Check opening",
-    "misses": 8
+    "misses": 9
   },
   {
     "id": "b8a725c6c768ed1d",
@@ -6665,7 +6689,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-16",
     "opening": "Check opening",
-    "misses": 42
+    "misses": 43
   },
   {
     "id": "740497a61cf70803",
@@ -6693,7 +6717,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-20",
     "opening": "Check opening",
-    "misses": 31
+    "misses": 32
   },
   {
     "id": "233a932e5d56b8db",
@@ -6721,7 +6745,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-25",
     "opening": "Check opening",
-    "misses": 14
+    "misses": 15
   },
   {
     "id": "961de52d40880ea9",
@@ -6748,7 +6772,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-28",
     "opening": "Check opening",
-    "misses": 5
+    "misses": 6
   },
   {
     "id": "c78272fcc3690f8f",
@@ -6775,7 +6799,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-24",
     "opening": "Check opening",
-    "misses": 19
+    "misses": 20
   },
   {
     "id": "b9de181f4e04efd8",
@@ -6802,7 +6826,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-20",
     "opening": "Check opening",
-    "misses": 32
+    "misses": 33
   },
   {
     "id": "07013df6b76ed124",
@@ -6829,7 +6853,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-24",
     "opening": "Check opening",
-    "misses": 19
+    "misses": 20
   },
   {
     "id": "d1702e9e1f5b6531",
@@ -6856,7 +6880,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-29",
     "opening": "Check opening",
-    "misses": 2
+    "misses": 3
   },
   {
     "id": "73aa9b62b5158359",
@@ -6883,7 +6907,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-29",
     "opening": "Check opening",
-    "misses": 2
+    "misses": 3
   },
   {
     "id": "51d18d1ef52a5b1a",
@@ -6910,7 +6934,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-28",
     "opening": "Check opening",
-    "misses": 5
+    "misses": 6
   },
   {
     "id": "760da63e72113138",
@@ -6937,7 +6961,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-22",
     "opening": "Check opening",
-    "misses": 22
+    "misses": 23
   },
   {
     "id": "9a10f50cab95c1f5",
@@ -6964,7 +6988,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-20",
     "opening": "Check opening",
-    "misses": 32
+    "misses": 33
   },
   {
     "id": "3ad82208eb8239bf",
@@ -6991,7 +7015,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-17",
     "opening": "Check opening",
-    "misses": 41
+    "misses": 42
   },
   {
     "id": "b94ad5bf96ef523e",
@@ -7018,7 +7042,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-22",
     "opening": "Check opening",
-    "misses": 22
+    "misses": 23
   },
   {
     "id": "ee43bfd36200193a",
@@ -7045,7 +7069,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-23",
     "opening": "Check opening",
-    "misses": 20
+    "misses": 21
   },
   {
     "id": "fd041960149049d0",
@@ -7070,7 +7094,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-24",
     "opening": "Check opening",
-    "misses": 18
+    "misses": 19
   },
   {
     "id": "d5d5281809d1eb1d",
@@ -7095,7 +7119,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-20",
     "opening": "Check opening",
-    "misses": 30
+    "misses": 31
   },
   {
     "id": "e5d3862136ac6c76",
