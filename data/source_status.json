@@ -9,13 +9,13 @@
     "source": "Apex Technology",
     "type": "ashby",
     "status": "OK",
-    "rows": 141
+    "rows": 142
   },
   {
     "source": "Etched",
     "type": "ashby",
     "status": "OK",
-    "rows": 117
+    "rows": 118
   },
   {
     "source": "Heron Power",
@@ -27,7 +27,7 @@
     "source": "Northwood Space",
     "type": "ashby",
     "status": "OK",
-    "rows": 64
+    "rows": 63
   },
   {
     "source": "Revel",
@@ -51,25 +51,25 @@
     "source": "Hardware Jobs (TrakkerHQ)",
     "type": "community",
     "status": "OK",
-    "rows": 202
+    "rows": 216
   },
   {
     "source": "Simplify Summer 2027",
     "type": "community",
     "status": "OK",
-    "rows": 186
+    "rows": 189
   },
   {
     "source": "Anduril",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 2602
+    "rows": 2625
   },
   {
     "source": "Astranis",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 163
+    "rows": 162
   },
   {
     "source": "DLR Group",
@@ -87,7 +87,7 @@
     "source": "General Matter",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 141
+    "rows": 140
   },
   {
     "source": "HP IQ",
@@ -123,25 +123,25 @@
     "source": "Rocket Lab",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 552
+    "rows": 559
   },
   {
     "source": "SpaceX",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 3221
+    "rows": 3271
   },
   {
     "source": "Stoke Space",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 63
+    "rows": 62
   },
   {
     "source": "Hermeus",
     "type": "lever",
     "status": "OK",
-    "rows": 80
+    "rows": 78
   },
   {
     "source": "Layup Parts",
