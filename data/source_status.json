@@ -9,7 +9,7 @@
     "source": "Apex Technology",
     "type": "ashby",
     "status": "OK",
-    "rows": 142
+    "rows": 140
   },
   {
     "source": "Etched",
@@ -21,13 +21,13 @@
     "source": "Heron Power",
     "type": "ashby",
     "status": "OK",
-    "rows": 63
+    "rows": 62
   },
   {
     "source": "Northwood Space",
     "type": "ashby",
     "status": "OK",
-    "rows": 63
+    "rows": 64
   },
   {
     "source": "Revel",
@@ -39,7 +39,7 @@
     "source": "Skydio",
     "type": "ashby",
     "status": "OK",
-    "rows": 187
+    "rows": 184
   },
   {
     "source": "Hardware Internships 2027",
@@ -51,25 +51,25 @@
     "source": "Hardware Jobs (TrakkerHQ)",
     "type": "community",
     "status": "OK",
-    "rows": 216
+    "rows": 221
   },
   {
     "source": "Simplify Summer 2027",
     "type": "community",
     "status": "OK",
-    "rows": 189
+    "rows": 195
   },
   {
     "source": "Anduril",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 2625
+    "rows": 2631
   },
   {
     "source": "Astranis",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 162
+    "rows": 163
   },
   {
     "source": "DLR Group",
@@ -87,31 +87,31 @@
     "source": "General Matter",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 140
+    "rows": 142
   },
   {
     "source": "HP IQ",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 27
+    "rows": 26
   },
   {
     "source": "K2 Space",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 248
+    "rows": 247
   },
   {
     "source": "Muon Space",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 123
+    "rows": 124
   },
   {
     "source": "Pacific Fusion",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 42
+    "rows": 44
   },
   {
     "source": "Parallel Systems",
@@ -123,13 +123,13 @@
     "source": "Rocket Lab",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 559
+    "rows": 553
   },
   {
     "source": "SpaceX",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 3271
+    "rows": 3276
   },
   {
     "source": "Stoke Space",
@@ -159,6 +159,6 @@
     "source": "Xcimer Energy",
     "type": "lever",
     "status": "OK",
-    "rows": 74
+    "rows": 75
   }
 ]
