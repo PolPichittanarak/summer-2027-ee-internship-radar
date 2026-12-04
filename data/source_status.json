@@ -51,19 +51,19 @@
     "source": "Hardware Jobs (TrakkerHQ)",
     "type": "community",
     "status": "OK",
-    "rows": 225
+    "rows": 223
   },
   {
     "source": "Simplify Summer 2027",
     "type": "community",
     "status": "OK",
-    "rows": 199
+    "rows": 197
   },
   {
     "source": "Anduril",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 2599
+    "rows": 2603
   },
   {
     "source": "Astranis",
@@ -129,7 +129,7 @@
     "source": "SpaceX",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 3322
+    "rows": 3321
   },
   {
     "source": "Stoke Space",
