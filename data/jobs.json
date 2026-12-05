@@ -1644,33 +1644,6 @@
     "misses": 0
   },
   {
-    "id": "0b50d90def82707c",
-    "company": "Skyworks Solutions",
-    "title": "Timing Analog Mixed Signal Design Summer 2027 Intern",
-    "location": "Nashua, NH",
-    "url": "https://careers.skyworksinc.com/job/Nashua-Timing-Analog-Mixed-Signal-Design-Summer-2027-Intern-NH-03062/1447410000",
-    "source": "Community: Hardware Jobs (TrakkerHQ)",
-    "source_key": "community:Hardware Jobs (TrakkerHQ)",
-    "summary": "",
-    "score": 58,
-    "category": "Analog / Mixed-signal",
-    "tags": [
-      "Analog / Mixed-signal"
-    ],
-    "eligibility": "See restriction columns",
-    "citizenship_requirement": "Not stated",
-    "export_control": "Not stated",
-    "security_clearance": "Not stated",
-    "visa_sponsorship": "Not stated",
-    "eligibility_evidence": "No explicit requirement found in available description",
-    "company_type": "Other / discovered",
-    "posted_at": "",
-    "first_seen": "2026-11-16",
-    "last_seen": "2026-12-05",
-    "opening": "Listed",
-    "misses": 1
-  },
-  {
     "id": "2a3ed7f883a5f60d",
     "company": "Teradyne",
     "title": "Analog Circuit Design Intern, Summer 2027 (Teradyne, Agoura Hills, CA)",
@@ -2232,33 +2205,6 @@
     "misses": 0
   },
   {
-    "id": "2172dfaa4ef5855c",
-    "company": "Marvell",
-    "title": "Hardware Signal Integrity Intern, MS - Summer 2027",
-    "location": "Santa Clara, CA",
-    "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Hardware-Signal-Integrity-Intern--MS---Summer-2027_2603877-1",
-    "source": "Community: Hardware Jobs (TrakkerHQ)",
-    "source_key": "community:Hardware Jobs (TrakkerHQ)",
-    "summary": "",
-    "score": 54,
-    "category": "High-speed / SI / PI",
-    "tags": [
-      "High-speed / SI / PI"
-    ],
-    "eligibility": "See restriction columns",
-    "citizenship_requirement": "Not stated",
-    "export_control": "Not stated",
-    "security_clearance": "Not stated",
-    "visa_sponsorship": "Not stated",
-    "eligibility_evidence": "No explicit requirement found in available description",
-    "company_type": "Other / discovered",
-    "posted_at": "",
-    "first_seen": "2026-11-16",
-    "last_seen": "2026-12-05",
-    "opening": "Listed",
-    "misses": 1
-  },
-  {
     "id": "48ce6a1ac2101666",
     "company": "Reliable-Robotics",
     "title": "FPGA Engineering Intern (Summer 2027)",
@@ -2481,7 +2427,7 @@
   },
   {
     "id": "56f695eed1173ae4",
-    "company": "↳",
+    "company": "Lightmatter",
     "title": "Analog Engineering Intern - Summer 2027",
     "location": "Mountain View, CA",
     "url": "https://simplify.jobs/p/57e7d759-c401-447e-9555-e80a8eb1261f",
@@ -5346,7 +5292,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-17",
     "opening": "Check opening",
-    "misses": 47
+    "misses": 48
   },
   {
     "id": "b354554846881e08",
@@ -5376,7 +5322,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-18",
     "opening": "Check opening",
-    "misses": 44
+    "misses": 45
   },
   {
     "id": "9f5cdb50fefe830d",
@@ -5406,7 +5352,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-17",
     "opening": "Check opening",
-    "misses": 48
+    "misses": 49
   },
   {
     "id": "25b31f64ed63bafb",
@@ -5436,7 +5382,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-18",
     "opening": "Check opening",
-    "misses": 45
+    "misses": 46
   },
   {
     "id": "41482c318f757ed5",
@@ -5466,7 +5412,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-23",
     "opening": "Check opening",
-    "misses": 28
+    "misses": 29
   },
   {
     "id": "ead55d4137cbf6d7",
@@ -5526,7 +5472,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-23",
     "opening": "Check opening",
-    "misses": 28
+    "misses": 29
   },
   {
     "id": "ab3a173902ac9982",
@@ -5554,7 +5500,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-28",
     "opening": "Check opening",
-    "misses": 13
+    "misses": 14
   },
   {
     "id": "2bf26c871d8d2098",
@@ -5582,7 +5528,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-28",
     "opening": "Check opening",
-    "misses": 16
+    "misses": 17
   },
   {
     "id": "c5b2c4818253dae1",
@@ -5610,7 +5556,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-20",
     "opening": "Check opening",
-    "misses": 40
+    "misses": 41
   },
   {
     "id": "b8aabc50072de2b7",
@@ -5640,7 +5586,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-30",
     "opening": "Check opening",
-    "misses": 8
+    "misses": 9
   },
   {
     "id": "f200d44d13b244b5",
@@ -5670,7 +5616,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-19",
     "opening": "Check opening",
-    "misses": 41
+    "misses": 42
   },
   {
     "id": "6d9b741766044b7a",
@@ -5700,7 +5646,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-20",
     "opening": "Check opening",
-    "misses": 38
+    "misses": 39
   },
   {
     "id": "5493609e507397a7",
@@ -5728,7 +5674,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-18",
     "opening": "Check opening",
-    "misses": 46
+    "misses": 47
   },
   {
     "id": "34de9be4aabe9182",
@@ -5841,7 +5787,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-12-04",
     "opening": "Check opening",
-    "misses": 4
+    "misses": 5
   },
   {
     "id": "67fc0db25aac4f6a",
@@ -5869,7 +5815,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-17",
     "opening": "Check opening",
-    "misses": 49
+    "misses": 50
   },
   {
     "id": "8c3e6ad1864c5c3e",
@@ -5897,7 +5843,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-22",
     "opening": "Check opening",
-    "misses": 33
+    "misses": 34
   },
   {
     "id": "1af8612d28688df1",
@@ -5956,7 +5902,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-24",
     "opening": "Check opening",
-    "misses": 26
+    "misses": 27
   },
   {
     "id": "567a73cfe6e9bae3",
@@ -5984,7 +5930,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-20",
     "opening": "Check opening",
-    "misses": 37
+    "misses": 38
   },
   {
     "id": "4ce8193bde7d3775",
@@ -6014,7 +5960,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-17",
     "opening": "Check opening",
-    "misses": 48
+    "misses": 49
   },
   {
     "id": "96b1c86ee42fb95b",
@@ -6044,7 +5990,34 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-23",
     "opening": "Check opening",
-    "misses": 28
+    "misses": 29
+  },
+  {
+    "id": "0b50d90def82707c",
+    "company": "Skyworks Solutions",
+    "title": "Timing Analog Mixed Signal Design Summer 2027 Intern",
+    "location": "Nashua, NH",
+    "url": "https://careers.skyworksinc.com/job/Nashua-Timing-Analog-Mixed-Signal-Design-Summer-2027-Intern-NH-03062/1447410000",
+    "source": "Community: Hardware Jobs (TrakkerHQ)",
+    "source_key": "community:Hardware Jobs (TrakkerHQ)",
+    "summary": "",
+    "score": 58,
+    "category": "Analog / Mixed-signal",
+    "tags": [
+      "Analog / Mixed-signal"
+    ],
+    "eligibility": "See restriction columns",
+    "citizenship_requirement": "Not stated",
+    "export_control": "Not stated",
+    "security_clearance": "Not stated",
+    "visa_sponsorship": "Not stated",
+    "eligibility_evidence": "No explicit requirement found in available description",
+    "company_type": "Other / discovered",
+    "posted_at": "",
+    "first_seen": "2026-11-16",
+    "last_seen": "2026-12-05",
+    "opening": "Check opening",
+    "misses": 2
   },
   {
     "id": "03ec6014a6da6a0f",
@@ -6071,7 +6044,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-20",
     "opening": "Check opening",
-    "misses": 40
+    "misses": 41
   },
   {
     "id": "a0ce20b0a413b621",
@@ -6098,7 +6071,7 @@
     "first_seen": "2026-11-23",
     "last_seen": "2026-12-02",
     "opening": "Check opening",
-    "misses": 6
+    "misses": 7
   },
   {
     "id": "c88591e6b43ecedb",
@@ -6128,7 +6101,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-17",
     "opening": "Check opening",
-    "misses": 47
+    "misses": 48
   },
   {
     "id": "0a41651836fb4f0d",
@@ -6155,7 +6128,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-12-04",
     "opening": "Check opening",
-    "misses": 3
+    "misses": 4
   },
   {
     "id": "481fdbcb708a7066",
@@ -6182,7 +6155,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-12-03",
     "opening": "Check opening",
-    "misses": 5
+    "misses": 6
   },
   {
     "id": "356003dfc9b6245d",
@@ -6209,7 +6182,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-18",
     "opening": "Check opening",
-    "misses": 45
+    "misses": 46
   },
   {
     "id": "04bb412e17b53748",
@@ -6237,7 +6210,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-17",
     "opening": "Check opening",
-    "misses": 48
+    "misses": 49
   },
   {
     "id": "e138a36514718098",
@@ -6264,7 +6237,34 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-22",
     "opening": "Check opening",
-    "misses": 30
+    "misses": 31
+  },
+  {
+    "id": "2172dfaa4ef5855c",
+    "company": "Marvell",
+    "title": "Hardware Signal Integrity Intern, MS - Summer 2027",
+    "location": "Santa Clara, CA",
+    "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Hardware-Signal-Integrity-Intern--MS---Summer-2027_2603877-1",
+    "source": "Community: Hardware Jobs (TrakkerHQ)",
+    "source_key": "community:Hardware Jobs (TrakkerHQ)",
+    "summary": "",
+    "score": 54,
+    "category": "High-speed / SI / PI",
+    "tags": [
+      "High-speed / SI / PI"
+    ],
+    "eligibility": "See restriction columns",
+    "citizenship_requirement": "Not stated",
+    "export_control": "Not stated",
+    "security_clearance": "Not stated",
+    "visa_sponsorship": "Not stated",
+    "eligibility_evidence": "No explicit requirement found in available description",
+    "company_type": "Other / discovered",
+    "posted_at": "",
+    "first_seen": "2026-11-16",
+    "last_seen": "2026-12-05",
+    "opening": "Check opening",
+    "misses": 2
   },
   {
     "id": "b6b938d2ca07c6b8",
@@ -6291,7 +6291,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-27",
     "opening": "Check opening",
-    "misses": 19
+    "misses": 20
   },
   {
     "id": "370e45160a755602",
@@ -6318,7 +6318,7 @@
     "first_seen": "2026-11-28",
     "last_seen": "2026-11-28",
     "opening": "Check opening",
-    "misses": 14
+    "misses": 15
   },
   {
     "id": "211ac725b292c6a0",
@@ -6345,7 +6345,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-28",
     "opening": "Check opening",
-    "misses": 14
+    "misses": 15
   },
   {
     "id": "4206365e54097fab",
@@ -6372,7 +6372,7 @@
     "first_seen": "2026-11-19",
     "last_seen": "2026-11-20",
     "opening": "Check opening",
-    "misses": 37
+    "misses": 38
   },
   {
     "id": "53b8b4ff028aca37",
@@ -6455,7 +6455,7 @@
     "first_seen": "2026-11-20",
     "last_seen": "2026-11-24",
     "opening": "Check opening",
-    "misses": 27
+    "misses": 28
   },
   {
     "id": "2907892a842f4df1",
@@ -6482,7 +6482,7 @@
     "first_seen": "2026-11-24",
     "last_seen": "2026-12-01",
     "opening": "Check opening",
-    "misses": 7
+    "misses": 8
   },
   {
     "id": "5ac946df952a4a0d",
@@ -6509,7 +6509,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-17",
     "opening": "Check opening",
-    "misses": 49
+    "misses": 50
   },
   {
     "id": "687d05e92c1de7f2",
@@ -6536,7 +6536,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-22",
     "opening": "Check opening",
-    "misses": 30
+    "misses": 31
   },
   {
     "id": "237c1a12c09965ac",
@@ -6563,7 +6563,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-22",
     "opening": "Check opening",
-    "misses": 30
+    "misses": 31
   },
   {
     "id": "828a829173424570",
@@ -6590,7 +6590,7 @@
     "first_seen": "2026-11-27",
     "last_seen": "2026-12-03",
     "opening": "Check opening",
-    "misses": 5
+    "misses": 6
   },
   {
     "id": "0063a0266825a7c9",
@@ -6617,7 +6617,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-20",
     "opening": "Check opening",
-    "misses": 37
+    "misses": 38
   },
   {
     "id": "80424ff96460d947",
@@ -6644,7 +6644,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-17",
     "opening": "Check opening",
-    "misses": 49
+    "misses": 50
   },
   {
     "id": "ba4d42629ca76886",
@@ -6671,7 +6671,7 @@
     "first_seen": "2026-11-17",
     "last_seen": "2026-11-25",
     "opening": "Check opening",
-    "misses": 24
+    "misses": 25
   },
   {
     "id": "2495324cf621a408",
@@ -6698,7 +6698,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-17",
     "opening": "Check opening",
-    "misses": 49
+    "misses": 50
   },
   {
     "id": "04191c8605c2e194",
@@ -6725,7 +6725,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-28",
     "opening": "Check opening",
-    "misses": 16
+    "misses": 17
   },
   {
     "id": "2338495fa255c637",
@@ -6753,7 +6753,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-12-01",
     "opening": "Check opening",
-    "misses": 7
+    "misses": 8
   },
   {
     "id": "b8a725c6c768ed1d",
@@ -6780,7 +6780,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-16",
     "opening": "Check opening",
-    "misses": 50
+    "misses": 51
   },
   {
     "id": "740497a61cf70803",
@@ -6808,7 +6808,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-20",
     "opening": "Check opening",
-    "misses": 39
+    "misses": 40
   },
   {
     "id": "233a932e5d56b8db",
@@ -6836,7 +6836,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-25",
     "opening": "Check opening",
-    "misses": 22
+    "misses": 23
   },
   {
     "id": "961de52d40880ea9",
@@ -6863,7 +6863,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-28",
     "opening": "Check opening",
-    "misses": 13
+    "misses": 14
   },
   {
     "id": "96c771e906804e2e",
@@ -6891,7 +6891,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-12-03",
     "opening": "Check opening",
-    "misses": 5
+    "misses": 6
   },
   {
     "id": "c78272fcc3690f8f",
@@ -6918,7 +6918,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-24",
     "opening": "Check opening",
-    "misses": 27
+    "misses": 28
   },
   {
     "id": "b9de181f4e04efd8",
@@ -6945,7 +6945,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-20",
     "opening": "Check opening",
-    "misses": 40
+    "misses": 41
   },
   {
     "id": "07013df6b76ed124",
@@ -6972,7 +6972,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-24",
     "opening": "Check opening",
-    "misses": 27
+    "misses": 28
   },
   {
     "id": "386fa0e2e055fc51",
@@ -6999,7 +6999,7 @@
     "first_seen": "2026-11-26",
     "last_seen": "2026-12-03",
     "opening": "Check opening",
-    "misses": 5
+    "misses": 6
   },
   {
     "id": "d1702e9e1f5b6531",
@@ -7026,7 +7026,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-29",
     "opening": "Check opening",
-    "misses": 10
+    "misses": 11
   },
   {
     "id": "73aa9b62b5158359",
@@ -7053,7 +7053,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-29",
     "opening": "Check opening",
-    "misses": 10
+    "misses": 11
   },
   {
     "id": "51d18d1ef52a5b1a",
@@ -7080,7 +7080,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-28",
     "opening": "Check opening",
-    "misses": 13
+    "misses": 14
   },
   {
     "id": "760da63e72113138",
@@ -7107,7 +7107,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-22",
     "opening": "Check opening",
-    "misses": 30
+    "misses": 31
   },
   {
     "id": "9a10f50cab95c1f5",
@@ -7134,7 +7134,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-20",
     "opening": "Check opening",
-    "misses": 40
+    "misses": 41
   },
   {
     "id": "3ad82208eb8239bf",
@@ -7161,7 +7161,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-17",
     "opening": "Check opening",
-    "misses": 49
+    "misses": 50
   },
   {
     "id": "b94ad5bf96ef523e",
@@ -7188,7 +7188,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-22",
     "opening": "Check opening",
-    "misses": 30
+    "misses": 31
   },
   {
     "id": "b748feaecf1bca71",
@@ -7215,7 +7215,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-30",
     "opening": "Check opening",
-    "misses": 8
+    "misses": 9
   },
   {
     "id": "975a2fb6c2f19402",
@@ -7242,7 +7242,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-12-01",
     "opening": "Check opening",
-    "misses": 7
+    "misses": 8
   },
   {
     "id": "f9007fc390dcba23",
@@ -7269,7 +7269,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-30",
     "opening": "Check opening",
-    "misses": 8
+    "misses": 9
   },
   {
     "id": "ee43bfd36200193a",
@@ -7296,7 +7296,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-23",
     "opening": "Check opening",
-    "misses": 28
+    "misses": 29
   },
   {
     "id": "e222c0bd485b7622",
@@ -7323,7 +7323,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-12-02",
     "opening": "Check opening",
-    "misses": 6
+    "misses": 7
   },
   {
     "id": "feaef9296d8ebfd5",
@@ -7348,7 +7348,7 @@
     "first_seen": "2026-11-25",
     "last_seen": "2026-12-04",
     "opening": "Check opening",
-    "misses": 3
+    "misses": 4
   },
   {
     "id": "2ca367078b885b71",
@@ -7373,7 +7373,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-12-03",
     "opening": "Check opening",
-    "misses": 5
+    "misses": 6
   },
   {
     "id": "87d44c8cea3e461e",
@@ -7398,7 +7398,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-12-04",
     "opening": "Check opening",
-    "misses": 3
+    "misses": 4
   },
   {
     "id": "35ca1658333bed6a",
@@ -7423,7 +7423,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-12-03",
     "opening": "Check opening",
-    "misses": 5
+    "misses": 6
   },
   {
     "id": "fd041960149049d0",
@@ -7448,7 +7448,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-24",
     "opening": "Check opening",
-    "misses": 26
+    "misses": 27
   },
   {
     "id": "d5d5281809d1eb1d",
@@ -7473,7 +7473,7 @@
     "first_seen": "2026-11-16",
     "last_seen": "2026-11-20",
     "opening": "Check opening",
-    "misses": 38
+    "misses": 39
   },
   {
     "id": "e5d3862136ac6c76",
