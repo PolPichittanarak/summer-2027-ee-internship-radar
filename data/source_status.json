@@ -27,7 +27,7 @@
     "source": "Northwood Space",
     "type": "ashby",
     "status": "OK",
-    "rows": 64
+    "rows": 65
   },
   {
     "source": "Revel",
@@ -39,7 +39,7 @@
     "source": "Skydio",
     "type": "ashby",
     "status": "OK",
-    "rows": 184
+    "rows": 185
   },
   {
     "source": "Hardware Internships 2027",
@@ -57,19 +57,19 @@
     "source": "Simplify Summer 2027",
     "type": "community",
     "status": "OK",
-    "rows": 191
+    "rows": 189
   },
   {
     "source": "Anduril",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 2605
+    "rows": 2622
   },
   {
     "source": "Astranis",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 164
+    "rows": 165
   },
   {
     "source": "DLR Group",
@@ -105,7 +105,7 @@
     "source": "Muon Space",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 121
+    "rows": 117
   },
   {
     "source": "Pacific Fusion",
@@ -117,37 +117,37 @@
     "source": "Parallel Systems",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 20
+    "rows": 21
   },
   {
     "source": "Rocket Lab",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 547
+    "rows": 546
   },
   {
     "source": "SpaceX",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 3377
+    "rows": 3399
   },
   {
     "source": "Stoke Space",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 61
+    "rows": 60
   },
   {
     "source": "Hermeus",
     "type": "lever",
     "status": "OK",
-    "rows": 79
+    "rows": 80
   },
   {
     "source": "Layup Parts",
     "type": "lever",
     "status": "OK",
-    "rows": 26
+    "rows": 29
   },
   {
     "source": "Shield AI",
@@ -159,6 +159,6 @@
     "source": "Xcimer Energy",
     "type": "lever",
     "status": "OK",
-    "rows": 78
+    "rows": 79
   }
 ]
