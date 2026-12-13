@@ -1,10 +1,10 @@
 {
-  "scan_utc": "2026-12-13 03:14 UTC",
+  "scan_utc": "2026-12-13 18:20 UTC",
   "year": 2027,
   "scanned": true,
   "source_ok": 27,
   "source_total": 27,
-  "listed": 189,
+  "listed": 185,
   "total": 285,
   "note": "First seen = discovered, not posted. Export controls are not a security clearance. Flags come from employer wording when available; verify work eligibility directly."
 }
