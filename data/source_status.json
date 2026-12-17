@@ -3,7 +3,7 @@
     "source": "Antares",
     "type": "ashby",
     "status": "OK",
-    "rows": 93
+    "rows": 94
   },
   {
     "source": "Apex Technology",
@@ -63,19 +63,19 @@
     "source": "Anduril",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 2640
+    "rows": 2643
   },
   {
     "source": "Astranis",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 155
+    "rows": 151
   },
   {
     "source": "DLR Group",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 143
+    "rows": 142
   },
   {
     "source": "Freeform",
@@ -87,7 +87,7 @@
     "source": "General Matter",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 145
+    "rows": 150
   },
   {
     "source": "HP IQ",
@@ -105,7 +105,7 @@
     "source": "Muon Space",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 113
+    "rows": 112
   },
   {
     "source": "Pacific Fusion",
@@ -123,19 +123,19 @@
     "source": "Rocket Lab",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 563
+    "rows": 560
   },
   {
     "source": "SpaceX",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 3559
+    "rows": 3571
   },
   {
     "source": "Stoke Space",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 71
+    "rows": 73
   },
   {
     "source": "Hermeus",
@@ -147,7 +147,7 @@
     "source": "Layup Parts",
     "type": "lever",
     "status": "OK",
-    "rows": 33
+    "rows": 34
   },
   {
     "source": "Shield AI",
