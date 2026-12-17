@@ -45,7 +45,7 @@
     "source": "Hardware Internships 2027",
     "type": "community",
     "status": "OK",
-    "rows": 13
+    "rows": 12
   },
   {
     "source": "Hardware Jobs (TrakkerHQ)",
@@ -57,25 +57,25 @@
     "source": "Simplify Summer 2027",
     "type": "community",
     "status": "OK",
-    "rows": 216
+    "rows": 218
   },
   {
     "source": "Anduril",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 2626
+    "rows": 2640
   },
   {
     "source": "Astranis",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 160
+    "rows": 155
   },
   {
     "source": "DLR Group",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 145
+    "rows": 143
   },
   {
     "source": "Freeform",
@@ -87,7 +87,7 @@
     "source": "General Matter",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 146
+    "rows": 145
   },
   {
     "source": "HP IQ",
@@ -123,13 +123,13 @@
     "source": "Rocket Lab",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 569
+    "rows": 563
   },
   {
     "source": "SpaceX",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 3564
+    "rows": 3559
   },
   {
     "source": "Stoke Space",
@@ -159,6 +159,6 @@
     "source": "Xcimer Energy",
     "type": "lever",
     "status": "OK",
-    "rows": 87
+    "rows": 91
   }
 ]
