@@ -15,7 +15,7 @@
     "source": "Etched",
     "type": "ashby",
     "status": "OK",
-    "rows": 129
+    "rows": 130
   },
   {
     "source": "Heron Power",
@@ -51,13 +51,13 @@
     "source": "Hardware Jobs (TrakkerHQ)",
     "type": "community",
     "status": "OK",
-    "rows": 180
+    "rows": 183
   },
   {
     "source": "Simplify Summer 2027",
     "type": "community",
     "status": "OK",
-    "rows": 208
+    "rows": 216
   },
   {
     "source": "Anduril",
@@ -69,7 +69,7 @@
     "source": "Astranis",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 161
+    "rows": 160
   },
   {
     "source": "DLR Group",
@@ -105,7 +105,7 @@
     "source": "Muon Space",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 114
+    "rows": 113
   },
   {
     "source": "Pacific Fusion",
@@ -129,13 +129,13 @@
     "source": "SpaceX",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 3504
+    "rows": 3562
   },
   {
     "source": "Stoke Space",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 70
+    "rows": 71
   },
   {
     "source": "Hermeus",
