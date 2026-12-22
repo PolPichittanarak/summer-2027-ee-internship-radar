@@ -57,7 +57,7 @@
     "source": "Simplify Summer 2027",
     "type": "community",
     "status": "OK",
-    "rows": 206
+    "rows": 205
   },
   {
     "source": "Anduril",
@@ -75,7 +75,7 @@
     "source": "DLR Group",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 108
+    "rows": 105
   },
   {
     "source": "Freeform",
@@ -129,13 +129,13 @@
     "source": "SpaceX",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 3610
+    "rows": 3611
   },
   {
     "source": "Stoke Space",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 75
+    "rows": 76
   },
   {
     "source": "Hermeus",
