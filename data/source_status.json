@@ -21,7 +21,7 @@
     "source": "Heron Power",
     "type": "ashby",
     "status": "OK",
-    "rows": 57
+    "rows": 55
   },
   {
     "source": "Northwood Space",
@@ -33,7 +33,7 @@
     "source": "Revel",
     "type": "ashby",
     "status": "OK",
-    "rows": 32
+    "rows": 33
   },
   {
     "source": "Skydio",
@@ -57,7 +57,7 @@
     "source": "Simplify Summer 2027",
     "type": "community",
     "status": "OK",
-    "rows": 205
+    "rows": 207
   },
   {
     "source": "Anduril",
@@ -75,7 +75,7 @@
     "source": "DLR Group",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 105
+    "rows": 87
   },
   {
     "source": "Freeform",
@@ -87,7 +87,7 @@
     "source": "General Matter",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 148
+    "rows": 149
   },
   {
     "source": "HP IQ",
@@ -123,19 +123,19 @@
     "source": "Rocket Lab",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 570
+    "rows": 583
   },
   {
     "source": "SpaceX",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 3611
+    "rows": 3602
   },
   {
     "source": "Stoke Space",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 76
+    "rows": 77
   },
   {
     "source": "Hermeus",
@@ -159,6 +159,6 @@
     "source": "Xcimer Energy",
     "type": "lever",
     "status": "OK",
-    "rows": 89
+    "rows": 88
   }
 ]
