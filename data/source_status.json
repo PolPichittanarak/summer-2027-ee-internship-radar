@@ -39,7 +39,7 @@
     "source": "Skydio",
     "type": "ashby",
     "status": "OK",
-    "rows": 191
+    "rows": 192
   },
   {
     "source": "Hardware Internships 2027",
@@ -57,13 +57,13 @@
     "source": "Simplify Summer 2027",
     "type": "community",
     "status": "OK",
-    "rows": 206
+    "rows": 205
   },
   {
     "source": "Anduril",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 2651
+    "rows": 2650
   },
   {
     "source": "Astranis",
@@ -75,7 +75,7 @@
     "source": "DLR Group",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 83
+    "rows": 82
   },
   {
     "source": "Freeform",
@@ -123,19 +123,19 @@
     "source": "Rocket Lab",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 587
+    "rows": 585
   },
   {
     "source": "SpaceX",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 3628
+    "rows": 3627
   },
   {
     "source": "Stoke Space",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 77
+    "rows": 78
   },
   {
     "source": "Hermeus",
