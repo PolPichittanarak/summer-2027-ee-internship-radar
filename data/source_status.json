@@ -63,7 +63,7 @@
     "source": "Anduril",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 2650
+    "rows": 2649
   },
   {
     "source": "Astranis",
@@ -99,7 +99,7 @@
     "source": "K2 Space",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 250
+    "rows": 249
   },
   {
     "source": "Muon Space",
@@ -129,13 +129,13 @@
     "source": "SpaceX",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 3638
+    "rows": 3635
   },
   {
     "source": "Stoke Space",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 77
+    "rows": 79
   },
   {
     "source": "Hermeus",
