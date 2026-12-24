@@ -15,7 +15,7 @@
     "source": "Etched",
     "type": "ashby",
     "status": "OK",
-    "rows": 128
+    "rows": 129
   },
   {
     "source": "Heron Power",
@@ -33,13 +33,13 @@
     "source": "Revel",
     "type": "ashby",
     "status": "OK",
-    "rows": 33
+    "rows": 34
   },
   {
     "source": "Skydio",
     "type": "ashby",
     "status": "OK",
-    "rows": 193
+    "rows": 197
   },
   {
     "source": "Hardware Internships 2027",
@@ -57,7 +57,7 @@
     "source": "Simplify Summer 2027",
     "type": "community",
     "status": "OK",
-    "rows": 206
+    "rows": 204
   },
   {
     "source": "Anduril",
@@ -99,7 +99,7 @@
     "source": "K2 Space",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 249
+    "rows": 250
   },
   {
     "source": "Muon Space",
@@ -111,7 +111,7 @@
     "source": "Pacific Fusion",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 44
+    "rows": 43
   },
   {
     "source": "Parallel Systems",
@@ -123,19 +123,19 @@
     "source": "Rocket Lab",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 584
+    "rows": 583
   },
   {
     "source": "SpaceX",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 3631
+    "rows": 3635
   },
   {
     "source": "Stoke Space",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 79
+    "rows": 76
   },
   {
     "source": "Hermeus",
@@ -159,6 +159,6 @@
     "source": "Xcimer Energy",
     "type": "lever",
     "status": "OK",
-    "rows": 88
+    "rows": 87
   }
 ]
