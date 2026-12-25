@@ -57,7 +57,7 @@
     "source": "Simplify Summer 2027",
     "type": "community",
     "status": "OK",
-    "rows": 206
+    "rows": 203
   },
   {
     "source": "Anduril",
@@ -99,7 +99,7 @@
     "source": "K2 Space",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 249
+    "rows": 250
   },
   {
     "source": "Muon Space",
@@ -129,7 +129,7 @@
     "source": "SpaceX",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 3635
+    "rows": 3636
   },
   {
     "source": "Stoke Space",
