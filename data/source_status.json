@@ -63,7 +63,7 @@
     "source": "Anduril",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 2641
+    "rows": 2642
   },
   {
     "source": "Astranis",
@@ -87,7 +87,7 @@
     "source": "General Matter",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 150
+    "rows": 149
   },
   {
     "source": "HP IQ",
@@ -105,7 +105,7 @@
     "source": "Muon Space",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 108
+    "rows": 104
   },
   {
     "source": "Pacific Fusion",
@@ -123,13 +123,13 @@
     "source": "Rocket Lab",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 591
+    "rows": 594
   },
   {
     "source": "SpaceX",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 3634
+    "rows": 3635
   },
   {
     "source": "Stoke Space",
