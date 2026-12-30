@@ -9,7 +9,7 @@
     "source": "Apex Technology",
     "type": "ashby",
     "status": "OK",
-    "rows": 133
+    "rows": 134
   },
   {
     "source": "Etched",
@@ -27,7 +27,7 @@
     "source": "Northwood Space",
     "type": "ashby",
     "status": "OK",
-    "rows": 72
+    "rows": 74
   },
   {
     "source": "Revel",
@@ -51,7 +51,7 @@
     "source": "Hardware Jobs (TrakkerHQ)",
     "type": "community",
     "status": "OK",
-    "rows": 139
+    "rows": 142
   },
   {
     "source": "Simplify Summer 2027",
@@ -63,7 +63,7 @@
     "source": "Anduril",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 2642
+    "rows": 2640
   },
   {
     "source": "Astranis",
@@ -123,13 +123,13 @@
     "source": "Rocket Lab",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 594
+    "rows": 597
   },
   {
     "source": "SpaceX",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 3635
+    "rows": 3631
   },
   {
     "source": "Stoke Space",
@@ -141,7 +141,7 @@
     "source": "Hermeus",
     "type": "lever",
     "status": "OK",
-    "rows": 80
+    "rows": 79
   },
   {
     "source": "Layup Parts",
