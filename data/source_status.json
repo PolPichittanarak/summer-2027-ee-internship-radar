@@ -9,7 +9,7 @@
     "source": "Apex Technology",
     "type": "ashby",
     "status": "OK",
-    "rows": 134
+    "rows": 132
   },
   {
     "source": "Etched",
@@ -33,7 +33,7 @@
     "source": "Revel",
     "type": "ashby",
     "status": "OK",
-    "rows": 34
+    "rows": 33
   },
   {
     "source": "Skydio",
@@ -57,13 +57,13 @@
     "source": "Simplify Summer 2027",
     "type": "community",
     "status": "OK",
-    "rows": 245
+    "rows": 248
   },
   {
     "source": "Anduril",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 2640
+    "rows": 2637
   },
   {
     "source": "Astranis",
@@ -87,7 +87,7 @@
     "source": "General Matter",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 149
+    "rows": 150
   },
   {
     "source": "HP IQ",
@@ -123,13 +123,13 @@
     "source": "Rocket Lab",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 580
+    "rows": 575
   },
   {
     "source": "SpaceX",
     "type": "greenhouse",
     "status": "OK",
-    "rows": 3632
+    "rows": 3651
   },
   {
     "source": "Stoke Space",
